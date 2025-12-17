@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+}
