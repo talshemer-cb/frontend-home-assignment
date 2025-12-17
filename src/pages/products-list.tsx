@@ -1,3 +1,3 @@
 export default function ProductsList() {
-  return <div>Products List Page 1</div>;
+  return <div>Products List Page 2</div>;
 }
